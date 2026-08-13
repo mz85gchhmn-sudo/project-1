@@ -1,0 +1,78 @@
+SET name John
+SET age 25
+EXPIRE age 5
+LPUSH cart apple
+LPUSH cart banana
+RPUSH cart mango
+LPOP cart
+HSET user name Alice
+HSET user age 30
+HDEL user age
+SADD fruits apple
+SADD fruits banana
+SADD fruits apple
+SREM fruits banana
+DEL name
+FLUSHALL
+SET name John
+SET name John
+SET age 25
+EXPIRE age 5
+LPUSH cart apple
+LPUSH cart banana
+RPUSH cart mango
+LPOP cart
+HSET user name Alice
+HSET user age 30
+HDEL user age
+SADD fruits apple
+SADD fruits banana
+SADD fruits apple
+SREM fruits banana
+DEL name
+FLUSHALL
+SET name John
+SET name John
+SET age 25
+EXPIRE age 5
+LPUSH cart apple
+LPUSH cart banana
+SET name John
+SET age 25
+EXPIRE age 5
+LPUSH cart apple
+LPUSH cart banana
+RPUSH cart mango
+LPOP cart
+HSET user name Alice
+HSET user age 30
+HDEL user age
+SADD fruits apple
+SADD fruits banana
+SADD fruits apple
+SREM fruits banana
+DEL name
+FLUSHALL
+SET name John
+SET name John
+SET age 25
+EXPIRE age 5
+LPUSH cart apple
+LPUSH cart banana
+RPUSH cart mango
+LPOP cart
+HSET user name Alice
+HSET user age 30
+HDEL user age
+SADD fruits apple
+SADD fruits banana
+SADD fruits apple
+SREM fruits banana
+DEL name
+FLUSHALL
+SET name John
+SET name John
+SET age 25
+EXPIRE age 5
+LPUSH cart apple
+LPUSH cart banana
