@@ -1,6 +1,6 @@
-# Redis Clone (Node.js)
+#Fast Storage (Node.js)
 
-A Redis server clone built from scratch in Node.js using the raw `net` module — no external frameworks, no Express. Built for a hackathon.
+A Storage cache built from scratch in Node.js using the raw `net` module — no external frameworks, no Express.
 
 
 ## Features
